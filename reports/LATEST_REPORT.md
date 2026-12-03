@@ -1,5 +1,11 @@
 # Latest Report
 
+## 2026-12-04 — Merge release/1.1-dev into main (user-approved)
+
+- Fast-forward merge with no conflicts: `main` moves from `db996f2` to the end of release/1.1-dev (Phase 1 complete).
+- Verification on the same commit before the push: check ✓, makemigrations --check ✓ (no migration), ruff ✓, `manage.py test core`: **856 tests OK**.
+- Pending (Phase 2, needs the owner): server and domain, SMTP, Firebase, store accounts, final app name/ID and logo, legal review.
+
 ## 2026-11-18 (update 2) — Cleaning up legacy reliance on user.school/role
 
 **Analysis first:** I counted about 95 reads of `user.school/role/academic_year` outside the tests. The authentication layer (`apply_membership_context`) copies the selected context onto these fields in memory for each request. So in real requests they already match the selected school. The real risk was in places that skipped the context entirely.
