@@ -99,10 +99,10 @@ export const Sidebar: React.FC<SidebarProps> = ({
               <div className="sidebar-brand-icon">
                 <Building2 size={18} />
               </div>
-              <span>منصة المدرسة</span>
+              <span>صَفّي</span>
             </div>
           ) : (
-            <div className="sidebar-brand-icon" title="منصة المدرسة">
+            <div className="sidebar-brand-icon" title="صَفّي">
               <Building2 size={18} />
             </div>
           )}

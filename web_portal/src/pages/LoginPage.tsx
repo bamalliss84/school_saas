@@ -80,7 +80,7 @@ export const LoginPage: React.FC = () => {
             <span className="login-brand-icon-wrap" aria-hidden="true">
               <GraduationCap size={17} />
             </span>
-            <span className="login-brand-title">منصة المدرسة</span>
+            <span className="login-brand-title">صَفّي</span>
           </div>
 
           {/* Heading & Subheading */}
@@ -172,7 +172,7 @@ export const LoginPage: React.FC = () => {
         </section>
 
         {/* Left Pane (RTL Second): Hub Diagram & Features */}
-        <section className="login-feature-pane" aria-label="ميزات منصة المدرسة">
+        <section className="login-feature-pane" aria-label="ميزات منصة صَفّي">
           <LoginIllustration />
           <h2 className="login-feature-title">
             إدارة مدرستك من مكان واحد

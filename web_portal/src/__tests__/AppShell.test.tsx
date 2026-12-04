@@ -57,7 +57,7 @@ describe('W1-D2 Main Application Shell', () => {
     );
 
     // Brand and School Context in Sidebar
-    expect(screen.getByText('منصة المدرسة')).toBeInTheDocument();
+    expect(screen.getByText('صَفّي')).toBeInTheDocument();
     expect(screen.getAllByText('مدرسة النور الأهلية').length).toBeGreaterThan(0);
     expect(screen.getAllByText(/2026\/2027/).length).toBeGreaterThan(0);
 

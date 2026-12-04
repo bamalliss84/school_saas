@@ -82,7 +82,7 @@ class _AppThemeHost extends StatelessWidget {
   final GoRouter router;
   @override
   Widget build(BuildContext context) => MaterialApp.router(
-        title: 'مدرستي',
+        title: 'صَفّي',
         debugShowCheckedModeBanner: false,
         locale: const Locale('ar'),
         builder: (context, child) => _DynamicAppTheme(child: child!),
@@ -151,7 +151,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                           ),
                           const SizedBox(height: 16),
                           Text(
-                            expired ? 'انتهت جلسة تسجيل الدخول' : 'مدرستي',
+                            expired ? 'انتهت جلسة تسجيل الدخول' : 'صَفّي',
                             style: Theme.of(context).textTheme.headlineMedium,
                             textAlign: TextAlign.center,
                           ),
@@ -267,7 +267,7 @@ class _RoleShellState extends ConsumerState<RoleShell> {
       _ => ['غير متاح'],
     };
     return Scaffold(
-        appBar: AppBar(title: Text(school?.schoolName ?? 'مدرستي'), actions: [
+        appBar: AppBar(title: Text(school?.schoolName ?? 'صَفّي'), actions: [
           IconButton(tooltip: 'تسجيل الخروج', 
               onPressed: () => ref.read(sessionProvider.notifier).logout(),
               icon: const Icon(Icons.logout))

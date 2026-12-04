@@ -35,8 +35,8 @@ from .services.identity import (
 )
 
 
-admin.site.site_header = 'نظام إدارة المدارس'
-admin.site.site_title = 'إدارة School SaaS'
+admin.site.site_header = 'صَفّي — إدارة المنصة'
+admin.site.site_title = 'إدارة صَفّي'
 admin.site.index_title = 'لوحة إدارة المدرسة'
 
 

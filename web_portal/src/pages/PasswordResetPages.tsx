@@ -22,7 +22,7 @@ const AuthCard: React.FC<{ title: string; subtitle: string; children: React.Reac
       <section className="login-form-pane" aria-labelledby="auth-heading" style={{ width: '100%' }}>
         <div className="login-brand-badge">
           <span className="login-brand-icon-wrap" aria-hidden="true"><GraduationCap size={17} /></span>
-          <span className="login-brand-title">منصة المدرسة</span>
+          <span className="login-brand-title">صَفّي</span>
         </div>
         <h1 id="auth-heading" className="login-heading">{title}</h1>
         <p className="login-subheading">{subtitle}</p>

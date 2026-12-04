@@ -45,7 +45,7 @@ describe('LoginPage (W1-D1 Visual Closure & Functionality)', () => {
     );
 
     // Brand and Headings
-    expect(screen.getByText('منصة المدرسة')).toBeInTheDocument();
+    expect(screen.getByText('صَفّي')).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: 'تسجيل الدخول' })).toBeInTheDocument();
     expect(
       screen.getByText('مرحباً بعودتك، أدخل بياناتك للوصول إلى لوحة إدارة المدرسة')

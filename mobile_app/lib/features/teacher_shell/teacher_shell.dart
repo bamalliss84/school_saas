@@ -187,7 +187,7 @@ class _TeacherShellState extends ConsumerState<TeacherShell> {
           ),
         _TeacherDestination.about => TeacherInformationScreen(
             title: 'حول التطبيق',
-            message: 'مدرستي — تطبيق المعلم',
+            message: 'صَفّي — تطبيق المعلم',
             icon: Icons.info_outline,
             onBack: () => setState(() => destination = null),
           ),

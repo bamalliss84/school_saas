@@ -17,7 +17,7 @@ Widget rtl(Widget child) => ProviderScope(
 void main() {
   testWidgets('login is Arabic and task focused', (tester) async {
     await tester.pumpWidget(rtl(const LoginScreen()));
-    expect(find.text('مدرستي'), findsOneWidget);
+    expect(find.text('صَفّي'), findsOneWidget);
     expect(find.text('رقم الجوال أو البريد الإلكتروني'), findsOneWidget);
     expect(find.text('تسجيل الدخول'), findsOneWidget);
   });

@@ -246,7 +246,7 @@ class _StudentShellState extends ConsumerState<StudentShell> {
           body: SafeArea(
             child: Column(children: [
               StudentAppHeader(
-                  schoolName: session.context?.schoolName ?? 'مدرستي',
+                  schoolName: session.context?.schoolName ?? 'صَفّي',
                   studentName: session.user?.fullName,
                   academicYear: session.context?.academicYearName,
                   notificationCount: communications is CommunicationsReady

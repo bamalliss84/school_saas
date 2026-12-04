@@ -162,7 +162,7 @@ REST_FRAMEWORK = {
 }
 
 SPECTACULAR_SETTINGS = {
-    'TITLE': 'School SaaS API',
+    'TITLE': 'Saffi API',
     'DESCRIPTION': 'Multi-tenant school management API. Prefer /api/v1/.',
     'VERSION': '1.0.0',
     'SERVE_INCLUDE_SCHEMA': False,

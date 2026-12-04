@@ -1,5 +1,14 @@
 # Latest Report
 
+## 2026-12-04 (update 2) — Product name: صَفّي (Saffi)
+
+- The owner chose the name after a check of domains (.com/.sa) and the App Store and Google Play: `saffi.sa` was available, and there is no education app with the same name.
+- Applied wherever users see the name: the icon label on Android and iOS, the login screen and the app title, the "about" screen in the teacher app, the web title and sidebar, the login and password-reset pages, the password-reset email, the Django admin, and the API title.
+- Replaced "مدرستي" in the app because it matches the name of the Ministry of Education platform.
+- Unchanged: `applicationId` (waiting on the owner's decision before the first store upload), code names, and internal docs.
+- New: `docs/MARKETING_SUMMARY.md`, marketing copy for the website.
+- Verification: check ✓, makemigrations ✓, ruff ✓, password-reset tests 12 OK, web 178 ✓ (typecheck and lint ✓), Flutter 238 ✓ (analyze: 19 pre-existing notes).
+
 ## 2026-12-04 — Merge release/1.1-dev into main (user-approved)
 
 - Fast-forward merge with no conflicts: `main` moves from `db996f2` to the end of release/1.1-dev (Phase 1 complete).
