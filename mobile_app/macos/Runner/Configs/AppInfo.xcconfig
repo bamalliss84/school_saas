@@ -8,7 +8,7 @@
 PRODUCT_NAME = school_saas_mobile
 
 // The application's bundle identifier
-PRODUCT_BUNDLE_IDENTIFIER = com.schoolsaas.schoolSaasMobile
+PRODUCT_BUNDLE_IDENTIFIER = com.haremvexa.saffi
 
 // The copyright displayed in application information
-PRODUCT_COPYRIGHT = Copyright © 2026 com.schoolsaas. All rights reserved.
+PRODUCT_COPYRIGHT = Copyright © 2026 Haremvexa. All rights reserved.

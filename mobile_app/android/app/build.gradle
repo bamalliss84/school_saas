@@ -15,7 +15,7 @@ if (hasUploadKey) {
 }
 
 android {
-    namespace = "com.schoolsaas.school_saas_mobile"
+    namespace = "com.haremvexa.saffi"
     compileSdk = 35
     ndkVersion = flutter.ndkVersion
 
@@ -31,7 +31,7 @@ android {
     defaultConfig {
         // Store identity: permanent after the first upload to Google Play.
         // Confirm the final value before that upload (docs/STORE_RELEASE.md).
-        applicationId = "com.schoolsaas.school_saas_mobile"
+        applicationId = "com.haremvexa.saffi"
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode

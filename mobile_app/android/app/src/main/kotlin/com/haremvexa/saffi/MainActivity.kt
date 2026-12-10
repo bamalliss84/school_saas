@@ -1,4 +1,4 @@
-package com.schoolsaas.school_saas_mobile
+package com.haremvexa.saffi
 
 import io.flutter.embedding.android.FlutterActivity
 

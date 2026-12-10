@@ -1,5 +1,11 @@
 # Latest Report
 
+## 2026-12-10 — Final app identifier: com.haremvexa.saffi
+
+- The owner approved `com.haremvexa.saffi`, for the company Haremvexa. Planned domain: `saffi.haremvexa.com`, with the web and the API on one address.
+- Android: `applicationId` and `namespace` changed, and `MainActivity.kt` moved to the new package. iOS and macOS: `PRODUCT_BUNDLE_IDENTIFIER` changed, including RunnerTests.
+- Verification: Flutter 238 ✓. Release APK built (28.5MB) with `aapt2` confirming `package=com.haremvexa.saffi` and label "صَفّي". The backend was not touched.
+
 ## 2026-12-04 (update 2) — Product name: صَفّي (Saffi)
 
 - The owner chose the name after a check of domains (.com/.sa) and the App Store and Google Play: `saffi.sa` was available, and there is no education app with the same name.
