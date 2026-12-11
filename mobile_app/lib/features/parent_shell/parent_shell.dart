@@ -355,7 +355,7 @@ class _ParentMoreState extends State<ParentMore> {
         Card(
           child: ListTile(
             leading: const CircleAvatar(
-              backgroundColor: Color(0x147447c8),
+              backgroundColor: Color(0x140f6e56),
               child:
                   Icon(Icons.family_restroom, color: RoleVisualTokens.parent),
             ),

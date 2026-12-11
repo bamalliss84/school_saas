@@ -92,7 +92,7 @@ class TeacherHeader extends StatelessWidget {
   Widget build(BuildContext context) => Container(
         decoration: const BoxDecoration(
           gradient: LinearGradient(
-            colors: [RoleVisualTokens.teacher, Color(0xff103f9f)],
+            colors: [RoleVisualTokens.teacher, RoleVisualTokens.teacherDeep],
             begin: Alignment.topRight,
             end: Alignment.bottomLeft,
           ),

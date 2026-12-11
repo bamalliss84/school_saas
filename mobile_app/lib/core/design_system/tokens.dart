@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 
 abstract final class AppColors {
-  static const primary = Color(0xff3157d5);
-  static const background = Color(0xfff7f8fc);
+  static const primary = Color(0xff0f6e56); // Saffi teal (shared screens)
+  static const background = Color(0xfff6f7f5);
   static const surface = Color(0xffffffff);
   static const textPrimary = Color(0xff182230);
   static const textSecondary = Color(0xff667085);

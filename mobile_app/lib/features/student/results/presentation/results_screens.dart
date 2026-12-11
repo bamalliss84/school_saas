@@ -3,6 +3,7 @@ import 'package:intl/intl.dart';
 
 import '../../../../core/design_system/components.dart';
 import '../../../../core/design_system/tokens.dart';
+import '../../../../core/design_system/role_visual_tokens.dart';
 import '../domain/result_models.dart';
 import 'results_controller.dart';
 
@@ -184,7 +185,7 @@ class ResultCard extends StatelessWidget {
                 width: 32,
                 height: 32,
                 decoration: BoxDecoration(
-                  color: AppColors.primary.withOpacity(0.06),
+                  color: RoleVisualTokens.student.withOpacity(0.06),
                   borderRadius: BorderRadius.circular(AppRadius.chip),
                 ),
                 child: const Icon(Icons.assessment_outlined,
@@ -277,8 +278,8 @@ class _ExamTypeBadge extends StatelessWidget {
           vertical: AppSpacing.x1,
         ),
         decoration: BoxDecoration(
-          color: AppColors.primary.withOpacity(0.08),
-          border: Border.all(color: AppColors.primary.withOpacity(0.18)),
+          color: RoleVisualTokens.student.withOpacity(0.08),
+          border: Border.all(color: RoleVisualTokens.student.withOpacity(0.18)),
           borderRadius: BorderRadius.circular(AppRadius.chip),
         ),
         child: Text(
@@ -288,7 +289,7 @@ class _ExamTypeBadge extends StatelessWidget {
           style: Theme.of(context)
               .textTheme
               .labelSmall
-              ?.copyWith(color: AppColors.primary),
+              ?.copyWith(color: RoleVisualTokens.student),
         ),
       );
 }

@@ -49,6 +49,31 @@ describe('W1-D2 Main Application Shell', () => {
     });
   });
 
+  it('marks the platform owner view and hides the badge inside a school', () => {
+    const base = UseAuthModule.useAuth();
+    vi.spyOn(UseAuthModule, 'useAuth').mockReturnValue({
+      ...base,
+      user: { ...base.user!, role: 'super_admin' },
+      activeMembership: null,
+      isSchoolAdmin: false,
+    });
+    render(
+      <MemoryRouter>
+        <AppShell />
+      </MemoryRouter>
+    );
+    expect(screen.getByText('مالك المنصة')).toBeInTheDocument();
+  });
+
+  it('does not show the owner badge to a school admin', () => {
+    render(
+      <MemoryRouter>
+        <AppShell />
+      </MemoryRouter>
+    );
+    expect(screen.queryByText('مالك المنصة')).not.toBeInTheDocument();
+  });
+
   it('renders Sidebar with brand, school info, and navigation items', () => {
     render(
       <MemoryRouter>

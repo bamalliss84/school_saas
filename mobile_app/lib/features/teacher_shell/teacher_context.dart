@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../core/design_system/components.dart';
 import '../../core/design_system/tokens.dart';
+import '../../core/design_system/role_visual_tokens.dart';
 import '../../core/models/school_context.dart';
 import 'teacher_shared.dart';
 
@@ -105,7 +106,7 @@ class _ContextOption extends StatelessWidget {
   Widget build(BuildContext context) => Container(
         decoration: BoxDecoration(
           border: selected
-              ? Border.all(color: AppColors.primary, width: 1.5)
+              ? Border.all(color: RoleVisualTokens.teacher, width: 1.5)
               : null,
           borderRadius: BorderRadius.circular(AppRadius.card),
         ),
@@ -133,7 +134,7 @@ class _ContextOption extends StatelessWidget {
               ),
             ),
             leading: selected
-                ? const Icon(Icons.check_circle, color: AppColors.primary)
+                ? const Icon(Icons.check_circle, color: RoleVisualTokens.teacher)
                 : const Icon(Icons.circle_outlined, color: AppColors.disabled),
             trailing: busy
                 ? const SizedBox.square(

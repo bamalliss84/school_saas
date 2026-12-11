@@ -2,6 +2,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 enum AppFont {
+  ibmPlexSansArabic('IBMPlexSansArabic', 'آي بي إم بلكس (افتراضي)'),
   tajawal('Tajawal', 'تجوال'),
   cairo('Cairo', 'كايرو'),
   notoSansArabic('NotoSansArabic', 'نوتو سانس عربي');
@@ -22,7 +23,7 @@ class SharedPreferencesFontStore implements FontPreferenceStore {
   Future<AppFont> read() async {
     final value = (await SharedPreferences.getInstance()).getString(_key);
     return AppFont.values.firstWhere((font) => font.name == value,
-        orElse: () => AppFont.tajawal);
+        orElse: () => AppFont.ibmPlexSansArabic);
   }
 
   @override
@@ -31,7 +32,7 @@ class SharedPreferencesFontStore implements FontPreferenceStore {
 }
 
 class FontController extends StateNotifier<AppFont> {
-  FontController(this._store) : super(AppFont.tajawal) {
+  FontController(this._store) : super(AppFont.ibmPlexSansArabic) {
     _load();
   }
   final FontPreferenceStore _store;

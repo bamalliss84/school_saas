@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../../../../core/design_system/tokens.dart';
+import '../../../../core/design_system/role_visual_tokens.dart';
 import '../../attendance/presentation/attendance_controller.dart';
 import '../../communications/presentation/communications_controller.dart';
 import '../../homework/domain/homework_models.dart';
@@ -177,7 +178,7 @@ class _Model {
         upcoming.addAll(pending
             .where((item) => !item.dueDate.isBefore(_dateOnly(now)))
             .take(3)
-            .map((item) => _Item(Icons.assignment_outlined, AppColors.primary,
+            .map((item) => _Item(Icons.assignment_outlined, RoleVisualTokens.student,
                 item.title, '${item.subject} • ${_date(item.dueDate)}', go.homework)));
       }
       if (!historical) {
@@ -202,7 +203,7 @@ class _Model {
         ));
       }
       if (data.badges.total > 0) {
-        metrics.add(_Metric(Icons.mark_chat_unread_outlined, const Color(0xff7047d7),
+        metrics.add(_Metric(Icons.mark_chat_unread_outlined, RoleVisualTokens.student,
             'التحديثات', '${data.badges.total} جديدة', go.communications));
       }
       updates.addAll(data.notifications
@@ -215,7 +216,7 @@ class _Model {
             .compareTo(a.publishedAt ?? DateTime(0)));
       updates.addAll(announcements.take(2).map((item) => _Item(
           Icons.campaign_outlined,
-          AppColors.primary,
+          RoleVisualTokens.student,
           item.title,
           item.publishedAt == null ? 'إعلان مدرسي' : _date(item.publishedAt!),
           go.updates)));
@@ -292,7 +293,7 @@ class _Hero extends StatelessWidget {
                   : const Color(0xffdfe3ff)),
           boxShadow: const [
             BoxShadow(
-                color: Color(0x0c3157d5), blurRadius: 16, offset: Offset(0, 6)),
+                color: Color(0x0c534ab7), blurRadius: 16, offset: Offset(0, 6)),
           ],
         ),
         child: historical
@@ -301,9 +302,9 @@ class _Hero extends StatelessWidget {
                     width: 44,
                     height: 44,
                     decoration: const BoxDecoration(
-                        color: Color(0x157047d7), shape: BoxShape.circle),
+                        color: Color(0x15534ab7), shape: BoxShape.circle),
                     child: const Icon(Icons.hourglass_bottom_rounded,
-                        color: Color(0xff7047d7))),
+                        color: RoleVisualTokens.student)),
                 const SizedBox(width: 12),
                 Expanded(
                     child: Column(
@@ -313,7 +314,7 @@ class _Hero extends StatelessWidget {
                           style: Theme.of(context)
                               .textTheme
                               .labelLarge
-                              ?.copyWith(color: const Color(0xff7047d7))),
+                              ?.copyWith(color: RoleVisualTokens.student)),
                       const SizedBox(height: 4),
                       Text('سجل أكاديمي سابق',
                           maxLines: 2,
@@ -540,7 +541,7 @@ class _SchoolDay extends StatelessWidget {
               if (timetable.current != null && timetable.next != null)
                 const Divider(height: 24),
               if (timetable.next != null)
-                _Lesson('التالي', timetable.next!, AppColors.primary,
+                _Lesson('التالي', timetable.next!, RoleVisualTokens.student,
                     Icons.auto_stories_rounded),
             ])));
   }

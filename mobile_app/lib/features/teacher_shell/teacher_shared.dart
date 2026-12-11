@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../core/design_system/components.dart';
 import '../../core/design_system/tokens.dart';
+import '../../core/design_system/role_visual_tokens.dart';
 
 class TeacherNestedPage extends StatelessWidget {
   const TeacherNestedPage({
@@ -62,7 +63,7 @@ class TeacherSmallLabel extends StatelessWidget {
   const TeacherSmallLabel({
     super.key,
     required this.label,
-    this.color = AppColors.primary,
+    this.color = RoleVisualTokens.teacher,
   });
 
   final String label;

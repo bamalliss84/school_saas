@@ -86,7 +86,7 @@ describe('F1F timetable', () => {
       ? { valid: false, errors: [{ index: 0, code: 'teacher_conflict', weekday: 1, period_id: 1 }], valid_cells: 0 }
       : {}) as never);
     renderPage('timetable');
-    await screen.findByRole('option', { name: 'أ. سالم — الرياضيات' });
+    await screen.findByRole('option', { name: 'أ. سالم — الرياضيات' }, { timeout: 3000 });
     const addCard = screen.getByText('إضافة حصة').closest('div') as HTMLElement;
     const [day, period, assignment] = within(addCard).getAllByRole('combobox');
     fireEvent.change(day, { target: { value: '1' } });
@@ -103,7 +103,7 @@ describe('F1F timetable', () => {
   it('saves a valid lesson through the atomic bulk endpoint', async () => {
     post.mockImplementation(async (url: string) => (url === '/timetable/validate/' ? { valid: true, errors: [], valid_cells: 1 } : {}) as never);
     renderPage('timetable');
-    await screen.findByRole('option', { name: 'أ. سالم — الرياضيات' });
+    await screen.findByRole('option', { name: 'أ. سالم — الرياضيات' }, { timeout: 3000 });
     const addCard = screen.getByText('إضافة حصة').closest('div') as HTMLElement;
     const [day, period, assignment] = within(addCard).getAllByRole('combobox');
     fireEvent.change(day, { target: { value: '1' } });

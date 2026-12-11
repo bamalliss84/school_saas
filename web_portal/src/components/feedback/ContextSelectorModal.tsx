@@ -249,7 +249,7 @@ export const ContextSelectorModal: React.FC = () => {
                         : 'var(--border-subtle)'
                     }`,
                     backgroundColor: isSelected
-                      ? '#eff6ff'
+                      ? 'var(--primary-50)'
                       : isUnavailable
                       ? 'var(--neutral-50)'
                       : '#ffffff',
@@ -259,7 +259,7 @@ export const ContextSelectorModal: React.FC = () => {
                     display: 'flex',
                     flexDirection: 'column',
                     gap: '0.375rem',
-                    boxShadow: isSelected ? '0 1px 3px rgba(37, 99, 235, 0.1)' : 'none',
+                    boxShadow: isSelected ? '0 1px 3px rgba(15, 110, 86, 0.1)' : 'none',
                   }}
                 >
                   {/* Top line: School Name + Badges */}

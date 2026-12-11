@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import '../../../../core/design_system/components.dart';
 import '../../../../core/design_system/tokens.dart';
+import '../../../../core/design_system/role_visual_tokens.dart';
 import '../data/timetable_repository.dart';
 import '../domain/timetable_models.dart';
 
@@ -50,11 +51,11 @@ class StudentHomeScreen extends StatelessWidget {
                     width: 40,
                     height: 40,
                     decoration: BoxDecoration(
-                      color: AppColors.primary.withOpacity(0.08),
+                      color: RoleVisualTokens.student.withOpacity(0.08),
                       borderRadius: BorderRadius.circular(AppRadius.chip),
                     ),
                     child: const Icon(Icons.fact_check_outlined,
-                        color: AppColors.primary),
+                        color: RoleVisualTokens.student),
                   ),
                   const SizedBox(width: AppSpacing.x3),
                   Expanded(
@@ -106,7 +107,7 @@ class StudentHomeScreen extends StatelessWidget {
                 label: 'الحصة التالية',
                 entry: data.next,
                 empty: 'لا توجد حصة قادمة',
-                accent: AppColors.primary,
+                accent: RoleVisualTokens.student,
               ),
             ]),
           ),
@@ -237,7 +238,7 @@ class LessonCard extends StatelessWidget {
   Widget build(BuildContext context) {
     final accent = switch (emphasis) {
       LessonEmphasis.current => AppColors.success,
-      LessonEmphasis.next => AppColors.primary,
+      LessonEmphasis.next => RoleVisualTokens.student,
       LessonEmphasis.neutral => AppColors.divider,
     };
     final stateLabel = switch (emphasis) {

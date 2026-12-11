@@ -100,6 +100,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
                 <Building2 size={18} />
               </div>
               <span>صَفّي</span>
+              {isPlatformOwner && <span className="owner-badge">مالك المنصة</span>}
             </div>
           ) : (
             <div className="sidebar-brand-icon" title="صَفّي">

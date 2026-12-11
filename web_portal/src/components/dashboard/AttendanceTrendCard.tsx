@@ -91,8 +91,8 @@ export const AttendanceTrendCard: React.FC<AttendanceTrendCardProps> = ({ trend,
           >
             <defs>
               <linearGradient id="attendanceGradient" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stopColor="#2563eb" stopOpacity="0.25" />
-                <stop offset="100%" stopColor="#2563eb" stopOpacity="0.0" />
+                <stop offset="0%" stopColor="#0f6e56" stopOpacity="0.25" />
+                <stop offset="100%" stopColor="#0f6e56" stopOpacity="0.0" />
               </linearGradient>
             </defs>
 
@@ -128,7 +128,7 @@ export const AttendanceTrendCard: React.FC<AttendanceTrendCardProps> = ({ trend,
             {areaPath && <path d={areaPath} fill="url(#attendanceGradient)" />}
 
             {/* Line Path */}
-            {linePath && <path d={linePath} fill="none" stroke="#2563eb" strokeWidth="2.5" strokeLinecap="round" />}
+            {linePath && <path d={linePath} fill="none" stroke="#0f6e56" strokeWidth="2.5" strokeLinecap="round" />}
 
             {/* Data Points and X-Axis Labels */}
             {points.map((pt, idx) => (
@@ -162,7 +162,7 @@ export const AttendanceTrendCard: React.FC<AttendanceTrendCardProps> = ({ trend,
                   cy={pt.y}
                   r={hoveredPoint?.date === pt.date ? 5.5 : 3.5}
                   fill="#ffffff"
-                  stroke="#2563eb"
+                  stroke="#0f6e56"
                   strokeWidth={hoveredPoint?.date === pt.date ? 3 : 2}
                   style={{ cursor: 'pointer', transition: 'all 0.15s ease' }}
                   onMouseEnter={() => setHoveredPoint(pt)}

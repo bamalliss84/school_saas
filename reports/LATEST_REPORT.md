@@ -1,5 +1,36 @@
 # Latest Report
 
+## 2026-12-12 — Saffi visual identity: one color per role plus IBM Plex Sans Arabic
+
+**Decision:** one shared Saffi identity (font, components and layout), with a distinct primary color per role so the user always knows which app is open: parent teal `#0f6e56` (Saffi's color), student purple `#534ab7`, teacher blue `#185fa5`, and the admin web neutral with the Saffi accent. The platform owner has an amber "مالك المنصة" badge.
+
+**Mobile:**
+- `RoleVisualTokens` holds the new colors, plus `fromRole` and deeper shades.
+- `buildAppTheme(font, role:)` sets the role color as the exact `primary`.
+- `_DynamicAppTheme` reads the role of the selected context, so the color changes automatically when switching accounts (for example, a teacher who is also a parent).
+- Student and teacher screens switched from the shared `AppColors.primary` to their own role color, and old hard-coded role colors were replaced.
+- IBM Plex Sans Arabic was added (4 weights, OFL license in `assets/fonts/OFL-IBMPlexSansArabic.txt`) as the default font. The old fonts stay as options.
+- Type scale: body 16/15, semibold headings, line height 1.6, captions 13.
+- New test: `test/role_theme_test.dart`.
+
+**Web:**
+- The `--primary-*` ramp is now Saffi teal, and every component reads it.
+- The font is IBM Plex Sans Arabic via Google Fonts.
+- Hard-coded blues were replaced: the login button, the brand icon, focus shadows, the attendance chart, and the context selector.
+- The platform owner badge has two tests.
+
+**Test robustness:** `ReleaseOneAcceptance` waited only 1 second for a dropdown list and failed under load in about 1 of 3 runs. The wait for that one query was raised to 3 seconds. The test logic is unchanged.
+
+**Verification:**
+- Flutter 241 ✓; analyze: 19 pre-existing notes.
+- Web 180 ✓ (4 runs in a row), typecheck ✓, lint ✓, build ✓.
+- Local browser review: login, admin dashboard, students page, and the platform owner page.
+- Mobile: role previews rendered as images.
+- The Flutter web build cannot run the full app, because the local drift database needs extra web files; this is not a bug in the phone app.
+- The backend was not touched. The servers were stopped.
+
+**Notes:** a login error appears in English ("Validation failed") when the fields are empty; this is pre-existing. The "إضافة طالب" button on the students page is too large. Both are left for the next phase.
+
 ## 2026-12-10 — Final app identifier: com.haremvexa.saffi
 
 - The owner approved `com.haremvexa.saffi`, for the company Haremvexa. Planned domain: `saffi.haremvexa.com`, with the web and the API on one address.

@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 import '../core/api/api_client.dart';
 import '../core/config/app_environment.dart';
 import '../core/design_system/app_theme.dart';
+import '../core/design_system/role_visual_tokens.dart';
 import '../core/design_system/components.dart';
 import '../core/local_database/app_database.dart';
 import '../core/models/school_context.dart';
@@ -97,8 +98,9 @@ class _DynamicAppTheme extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final font = ref.watch(fontProvider);
+    final role = ref.watch(sessionProvider.select((s) => s.context?.role));
     return Theme(
-      data: buildAppTheme(font),
+      data: buildAppTheme(font, role: RoleVisualTokens.fromRole(role)),
       child: Directionality(textDirection: TextDirection.rtl, child: child),
     );
   }

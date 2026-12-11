@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import '../../core/design_system/components.dart';
 import '../../core/design_system/tokens.dart';
+import '../../core/design_system/role_visual_tokens.dart';
 import '../../core/models/school_context.dart';
 import 'student_profile_controller.dart';
 import 'student_profile_models.dart';
@@ -96,9 +97,9 @@ class _MoreTile extends StatelessWidget {
         leading: Container(
             padding: const EdgeInsets.all(AppSpacing.x2),
             decoration: BoxDecoration(
-                color: AppColors.primary.withOpacity(.08),
+                color: RoleVisualTokens.student.withOpacity(.08),
                 borderRadius: BorderRadius.circular(AppRadius.chip)),
-            child: Icon(icon, color: AppColors.primary)),
+            child: Icon(icon, color: RoleVisualTokens.student)),
         title: Text(label),
         trailing: const Icon(Icons.chevron_left),
         onTap: onTap,
@@ -302,7 +303,7 @@ class StudentAboutScreen extends StatelessWidget {
       onBack: onBack,
       child: const AppCard(
           child: Column(children: [
-        Icon(Icons.school, size: 52, color: AppColors.primary),
+        Icon(Icons.school, size: 52, color: RoleVisualTokens.student),
         SizedBox(height: AppSpacing.x3),
         Text('تطبيق المدرسة', style: TextStyle(fontWeight: FontWeight.bold)),
         SizedBox(height: AppSpacing.x2),

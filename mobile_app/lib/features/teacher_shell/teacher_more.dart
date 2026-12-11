@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../app/session/app_session.dart';
 import '../../core/design_system/components.dart';
 import '../../core/design_system/tokens.dart';
+import '../../core/design_system/role_visual_tokens.dart';
 import '../../core/models/school_context.dart';
 import '../../core/preferences/font_preferences.dart';
 import '../teacher/profile/teacher_profile.dart';
@@ -260,7 +261,7 @@ class TeacherInformationScreen extends StatelessWidget {
         child: Center(
           child: AppCard(
             child: Column(mainAxisSize: MainAxisSize.min, children: [
-              Icon(icon, size: 48, color: AppColors.primary),
+              Icon(icon, size: 48, color: RoleVisualTokens.teacher),
               const SizedBox(height: AppSpacing.x3),
               Text(message, textAlign: TextAlign.center),
             ]),
@@ -293,7 +294,7 @@ class _MoreTile extends StatelessWidget {
   @override
   Widget build(BuildContext context) => ListTile(
         contentPadding: EdgeInsets.zero,
-        leading: Icon(icon, color: AppColors.primary),
+        leading: Icon(icon, color: RoleVisualTokens.teacher),
         title: Text(label),
         trailing: const Icon(Icons.chevron_left),
         onTap: onTap,

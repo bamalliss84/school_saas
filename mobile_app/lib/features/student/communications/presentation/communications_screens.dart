@@ -3,6 +3,7 @@ import 'package:file_selector/file_selector.dart';
 
 import '../../../../core/design_system/components.dart';
 import '../../../../core/design_system/tokens.dart';
+import '../../../../core/design_system/role_visual_tokens.dart';
 import '../data/communications_repository.dart';
 import '../domain/communication_models.dart';
 
@@ -395,7 +396,7 @@ class _SupportStatusBadge extends StatelessWidget {
           vertical: AppSpacing.x1,
         ),
         decoration: BoxDecoration(
-          color: AppColors.primary.withOpacity(0.08),
+          color: RoleVisualTokens.student.withOpacity(0.08),
           borderRadius: BorderRadius.circular(AppRadius.chip),
         ),
         child: Text(
@@ -405,7 +406,7 @@ class _SupportStatusBadge extends StatelessWidget {
           style: Theme.of(context)
               .textTheme
               .labelSmall
-              ?.copyWith(color: AppColors.primary),
+              ?.copyWith(color: RoleVisualTokens.student),
         ),
       );
 }
@@ -491,8 +492,8 @@ class _ConversationDetailScreenState extends State<ConversationDetailScreen> {
                                     gradient: isStudent
                                         ? const LinearGradient(
                                             colors: [
-                                              Color(0xff3157d5),
-                                              Color(0xff5f7fe2),
+                                              RoleVisualTokens.student,
+                                              Color(0xff7f77dd),
                                             ],
                                             begin: AlignmentDirectional
                                                 .centerStart,

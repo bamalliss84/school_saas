@@ -27,12 +27,12 @@
 .btn-primary {
   background-color: var(--primary-600);
   color: var(--text-inverse);
-  box-shadow: 0 1px 2px 0 rgba(37, 99, 235, 0.2);
+  box-shadow: 0 1px 2px 0 rgba(15, 110, 86, 0.2);
 }
 
 .btn-primary:hover:not(:disabled) {
   background-color: var(--primary-700);
-  box-shadow: 0 2px 4px 0 rgba(37, 99, 235, 0.3);
+  box-shadow: 0 2px 4px 0 rgba(15, 110, 86, 0.3);
 }
 
 .btn-secondary {
@@ -204,7 +204,7 @@
 .form-input:focus, .form-select:focus {
   outline: none;
   border-color: var(--border-focus);
-  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+  box-shadow: 0 0 0 3px rgba(23, 138, 105, 0.15);
 }
 
 .form-input.has-error, .form-select.has-error {
@@ -351,7 +351,7 @@
 
 .sidebar-link.active {
   color: var(--primary-800);
-  background-color: #dbeafe;
+  background-color: var(--primary-100);
   font-weight: 700;
 }
 
@@ -467,7 +467,7 @@
   outline: none;
   background-color: #ffffff;
   border-color: var(--border-focus);
-  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.15);
+  box-shadow: 0 0 0 2px rgba(23, 138, 105, 0.15);
 }
 
 .topbar-search-icon {
@@ -811,12 +811,12 @@
   width: 30px;
   height: 30px;
   border-radius: var(--radius-full);
-  background-color: #94a3b8;
+  background-color: var(--primary-600);
   color: #ffffff;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 2px 5px rgba(148, 163, 184, 0.3);
+  box-shadow: 0 2px 5px rgba(15, 110, 86, 0.3);
 }
 
 .login-brand-title {
@@ -861,7 +861,7 @@
 
 .login-form-pane .form-input:focus {
   border-color: var(--border-focus);
-  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.15);
+  box-shadow: 0 0 0 2px rgba(23, 138, 105, 0.15);
 }
 
 .login-form-pane .form-input.has-error {
@@ -889,11 +889,11 @@
   height: 40px;
   border-radius: 6px;
   font-weight: 700;
-  background-color: #1e3a8a;
+  background-color: var(--primary-600);
 }
 
 .login-form-pane .btn-lg:hover:not(:disabled) {
-  background-color: #172554;
+  background-color: var(--primary-700);
 }
 
 .login-footer-caption {
@@ -952,10 +952,10 @@
   top: 50%;
   width: 52px;
   height: 52px;
-  background-color: #1e293b;
+  background-color: var(--primary-600);
   border-radius: 12px;
-  border: 2px solid #334155;
-  box-shadow: 0 6px 12px -3px rgba(30, 41, 59, 0.35);
+  border: 2px solid var(--primary-700);
+  box-shadow: 0 6px 12px -3px rgba(15, 110, 86, 0.35);
   color: #ffffff;
   z-index: 10;
 }
@@ -1950,9 +1950,9 @@
   border: 1px solid #a7f3d0;
 }
 .token-pill.info {
-  background-color: #eff6ff;
-  color: #1e40af;
-  border: 1px solid #bfdbfe;
+  background-color: var(--primary-50);
+  color: var(--primary-800);
+  border: 1px solid var(--primary-200);
 }
 .token-pill.warning {
   background-color: #fffbeb;
@@ -2385,3 +2385,17 @@
 
 
 
+
+/* Platform owner badge: makes the global owner view unmistakable */
+.owner-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.125rem 0.5rem;
+  border-radius: var(--radius-full);
+  background-color: var(--owner-bg);
+  color: var(--owner-text);
+  border: 1px solid var(--owner-border);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
